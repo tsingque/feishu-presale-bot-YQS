@@ -1,0 +1,9 @@
+entries:
+  - source: sales-proposal-main/curriculum/00-README-学习路径.md
+    title: 售前训练营学习路径
+    doc_id: doccn_replace_with_real_id
+    wiki_space_id: wiki_space_replace_with_real_id
+  - source: YQS-Sales-Deck-Factory/projects/测试_华东内河航运/01_discovery/客户信息卡.md
+    title: 华东内河航运-客户信息卡
+    doc_id: doccn_replace_with_real_id
+    wiki_space_id: wiki_space_replace_with_real_id
